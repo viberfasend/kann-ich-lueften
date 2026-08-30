@@ -76,7 +76,22 @@ muss – das gilt auch für den Service-Worker-Scope und die Manifest-URLs.
 
 Vite, TypeScript, Lit (Web Components), Vitest. Kein Backend, keine API-Keys.
 
-## Haftung
+## Haftungsausschluss
 
-Rechenhilfe, keine Bausubstanzbewertung. Bei sichtbarem Schimmel oder anhaltend feuchten Wänden
-gehört ein Sachverständiger ins Haus.
+Privates Projekt, rechnerische Orientierungshilfe – kein Ersatz für eine fachgerechte Messung
+oder die Beurteilung durch eine sachkundige Person.
+
+Die Berechnung beruht auf vereinfachten Modellen und auf Werten, deren Richtigkeit hier nicht
+überprüfbar ist: Fühler können falsch aufgestellt oder dejustiert sein, Wetterdaten sind
+Modellwerte für einen Gitterpunkt, und die Temperatur der kältesten Oberfläche im Raum wird
+lediglich geschätzt. Die Ergebnisse können im Einzelfall falsch sein.
+
+Es wird keine Gewähr für Richtigkeit, Vollständigkeit, Aktualität oder Verfügbarkeit übernommen.
+Die Nutzung erfolgt auf eigene Verantwortung. Eine Haftung für Schäden, die aus der Nutzung oder
+Nichtnutzung dieser Seite oder aus dem Vertrauen auf ihre Ergebnisse entstehen, ist
+ausgeschlossen – insbesondere für Feuchte-, Schimmel- und sonstige Bauschäden, für Energiekosten
+sowie für gesundheitliche Folgen. Unberührt bleibt die Haftung für Vorsatz und grobe
+Fahrlässigkeit sowie für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit.
+
+Bei sichtbarem Schimmel, durchfeuchteten Wänden oder dem Verdacht auf einen Bauschaden gehört
+eine Fachperson ins Haus.

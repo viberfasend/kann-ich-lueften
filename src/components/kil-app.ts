@@ -160,8 +160,35 @@ export class KilApp extends LitElement {
         color: var(--kil-ink-dim);
       }
 
+      footer p {
+        margin: 0 0 0.6rem;
+      }
+
       footer a {
         color: inherit;
+      }
+
+      .disclaimer {
+        margin-top: 1.25rem;
+        padding: 1rem 1.25rem;
+        border: 1px solid var(--kil-line);
+        border-left: 3px solid var(--kil-line-strong);
+        border-radius: var(--kil-radius);
+        background: var(--kil-surface);
+      }
+
+      .disclaimer h2 {
+        margin: 0 0 0.5rem;
+        font-size: 0.6875rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-stretch: 112%;
+        color: var(--kil-ink);
+      }
+
+      .disclaimer p:last-child {
+        margin-bottom: 0;
       }
     `,
   ]
@@ -352,9 +379,44 @@ export class KilApp extends LitElement {
       </main>
 
       <footer>
-        Vergleicht die absolute Feuchte beider Luftmassen nach der Magnus-Formel und prüft, ob die
-        Außenluft an kalten Oberflächen kondensieren würde. Rechenweg, Regeln und Quellen liegen im
-        Ordner <code>docs/</code>. Die Werte ersetzen keine Bausubstanzbewertung.
+        <p>
+          Vergleicht die absolute Feuchte beider Luftmassen nach der Magnus-Formel und prüft, ob
+          die Außenluft an kalten Oberflächen kondensieren würde. Rechenweg, Regeln und Quellen
+          liegen im Ordner <code>docs/</code>.
+        </p>
+
+        <section class="disclaimer">
+          <h2>Haftungsausschluss</h2>
+          <p>
+            Diese Seite ist ein privates Projekt und liefert eine rechnerische Orientierungshilfe
+            aus den Werten, die eingegeben oder von einem Wetterdienst abgerufen werden. Sie
+            ersetzt weder eine fachgerechte Messung noch die Beurteilung durch eine sachkundige
+            Person.
+          </p>
+          <p>
+            Die Berechnung beruht auf vereinfachten Modellen und auf Werten, deren Richtigkeit
+            hier nicht überprüfbar ist: Fühler können falsch aufgestellt oder dejustiert sein,
+            Wetterdaten sind Modellwerte für einen Gitterpunkt, und die Temperatur der kältesten
+            Oberfläche im Raum wird lediglich geschätzt. Die Ergebnisse können deshalb im
+            Einzelfall falsch sein.
+          </p>
+          <p>
+            Es wird keine Gewähr für Richtigkeit, Vollständigkeit, Aktualität oder Verfügbarkeit
+            übernommen. Die Nutzung erfolgt auf eigene Verantwortung. Eine Haftung für Schäden,
+            die aus der Nutzung oder Nichtnutzung dieser Seite oder aus dem Vertrauen auf ihre
+            Ergebnisse entstehen, ist ausgeschlossen – insbesondere für Feuchte-, Schimmel- und
+            sonstige Bauschäden, für Energiekosten sowie für gesundheitliche Folgen.
+          </p>
+          <p>
+            Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit sowie für Schäden
+            aus der Verletzung des Lebens, des Körpers oder der Gesundheit.
+          </p>
+          <p>
+            Bei sichtbarem Schimmel, durchfeuchteten Wänden oder dem Verdacht auf einen Bauschaden
+            ist eine Fachperson hinzuzuziehen – etwa ein Sachverständigenbüro für Bauphysik, ein
+            Fachbetrieb oder eine Energieberatung.
+          </p>
+        </section>
       </footer>
     `
   }
