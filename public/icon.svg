@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kann ich lüften">
+  <rect width="512" height="512" rx="96" fill="#0d1f27"/>
+  <!-- gemeinsame Skala mit zwei Luftmassen: das Signaturmotiv der App -->
+  <rect x="72" y="248" width="368" height="16" rx="8" fill="#3a5c68"/>
+  <rect x="128" y="240" width="192" height="32" rx="10" fill="#45c2c9"/>
+  <g fill="#f4fafb">
+    <rect x="118" y="196" width="20" height="120" rx="6"/>
+    <rect x="310" y="196" width="20" height="120" rx="6"/>
+  </g>
+  <circle cx="128" cy="256" r="30" fill="#f4fafb"/>
+  <circle cx="320" cy="256" r="30" fill="#45c2c9" stroke="#f4fafb" stroke-width="12"/>
+</svg>

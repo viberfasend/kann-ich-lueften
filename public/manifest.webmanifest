@@ -1,0 +1,17 @@
+{
+  "name": "Kann ich lüften?",
+  "short_name": "Lüften?",
+  "description": "Sagt anhand von Temperatur und Luftfeuchte innen und außen, ob Lüften gerade trocknet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e7edef",
+  "theme_color": "#0f7b87",
+  "lang": "de",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
