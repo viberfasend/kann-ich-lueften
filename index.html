@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kann ich lüften?</title>
+    <meta
+      name="description"
+      content="Vergleicht Temperatur und Luftfeuchte innen und außen und sagt, ob Lüften gerade trocknet oder Feuchtigkeit hereinholt."
+    />
+    <meta name="theme-color" content="#0f7b87" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <style>
+      :root {
+        color-scheme: light dark;
+
+        --kil-font-ui: 'Archivo Variable', 'Segoe UI', system-ui, sans-serif;
+        --kil-font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+        --kil-bg: #e7edef;
+        --kil-surface: #fbfcfc;
+        --kil-ink: #0d1f27;
+        --kil-ink-dim: #5b727c;
+        --kil-line: #d4dee1;
+        --kil-line-strong: #a9bcc2;
+
+        --kil-good: #0f7b87;
+        --kil-bad: #8e2f55;
+        --kil-neutral: #a9701a;
+
+        --kil-verdict-yes: #0f7b87;
+        --kil-verdict-weak: #2f6f7d;
+        --kil-verdict-neutral: #a9701a;
+        --kil-verdict-no: #8e2f55;
+
+        --kil-radius: 10px;
+        --kil-gap: 1.25rem;
+        --kil-motion: 260ms;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --kil-bg: #0b171d;
+          --kil-surface: #12242c;
+          --kil-ink: #e6eef0;
+          --kil-ink-dim: #90a7af;
+          --kil-line: #213a44;
+          --kil-line-strong: #3a5c68;
+
+          --kil-good: #45c2c9;
+          --kil-bad: #e2718f;
+          --kil-neutral: #e0a94a;
+
+          --kil-verdict-yes: #45c2c9;
+          --kil-verdict-weak: #6fb3ba;
+          --kil-verdict-neutral: #e0a94a;
+          --kil-verdict-no: #e2718f;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        :root {
+          --kil-motion: 0ms;
+        }
+      }
+
+      html {
+        background: var(--kil-bg);
+      }
+
+      body {
+        margin: 0;
+        min-height: 100svh;
+        background:
+          radial-gradient(120% 60% at 50% 0%, color-mix(in oklab, var(--kil-surface) 70%, transparent), transparent 60%),
+          var(--kil-bg);
+        color: var(--kil-ink);
+        font-family: var(--kil-font-ui);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .noscript {
+        max-width: 40rem;
+        margin: 4rem auto;
+        padding: 0 1rem;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <kil-app></kil-app>
+    <noscript>
+      <p class="noscript">
+        Diese Seite rechnet die Lüftungsempfehlung im Browser aus und braucht dafür JavaScript.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
