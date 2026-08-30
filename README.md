@@ -1,5 +1,7 @@
 # Kann ich lüften?
 
+**Live: https://andi1984.github.io/kann-ich-lueften/**
+
 Kleine Web-App, die aus Temperatur und relativer Luftfeuchte **innen und außen** ausrechnet,
 ob Lüften die Wohnung gerade trocknet oder ihr Feuchtigkeit zuführt.
 
@@ -55,6 +57,20 @@ Details und Belege in [`docs/04-sensoren-und-web-apis.md`](docs/04-sensoren-und-
 | [`docs/05-webcomponents-evaluierung.md`](docs/05-webcomponents-evaluierung.md) | Auswahl der Komponentenbibliothek |
 | [`docs/06-architektur-und-caching.md`](docs/06-architektur-und-caching.md) | Schichten, Datenfluss, drei Cache-Ebenen |
 | [`docs/quellen.md`](docs/quellen.md) | alle Quellen |
+
+## Deployment
+
+Jeder Push auf `main` baut und veröffentlicht die Seite über GitHub Actions
+(`.github/workflows/deploy.yml`): `npm ci`, `npm test`, `npm run build`, dann Upload von
+`dist/` als Pages-Artefakt. Schlagen die Tests fehl, wird nichts deployt.
+
+Als Quelle ist in den Repository-Einstellungen **GitHub Actions** eingestellt, nicht der
+klassische Branch-Modus – sonst würde Pages die ungebaute `index.html` mit ihrem
+Dev-Einstiegspunkt `/src/main.ts` ausliefern.
+
+Vite baut mit `base: './'`, alle Pfade sind also relativ. Die Seite läuft dadurch sowohl unter
+`/kann-ich-lueften/` als auch unter einer eigenen Domain, ohne dass etwas umkonfiguriert werden
+muss – das gilt auch für den Service-Worker-Scope und die Manifest-URLs.
 
 ## Stack
 
